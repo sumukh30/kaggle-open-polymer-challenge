@@ -1,0 +1,17 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+pyarrow
+tqdm
+
+# Chemistry / features
+rdkit
+
+# Models
+lightgbm
+xgboost
+
+# Optional: if you save/load models with joblib
+joblib

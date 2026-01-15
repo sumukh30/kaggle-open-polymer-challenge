@@ -1,0 +1,14 @@
+# Notebooks
+jupyter
+ipykernel
+
+# Testing
+pytest
+
+# Lint/format
+ruff
+black
+
+# Plotting for EDA
+matplotlib
+seaborn
